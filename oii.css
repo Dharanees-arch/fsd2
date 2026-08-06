@@ -1,0 +1,164 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#f5f7fa;
+  color:#333;
+}
+
+/* Navbar - Flexbox */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 8%;
+  background:#2563eb;
+  color:white;
+}
+
+.nav-links{
+  display:flex;
+  list-style:none;
+  gap:20px;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  padding:6px 10px;
+  border-radius:6px;
+}
+
+.nav-links a:hover{
+  background:rgba(255,255,255,0.2);
+}
+
+.nav-links a.active{
+  background:rgba(255,255,255,0.3);
+}
+
+/* Hero - Flexbox */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:60px 8%;
+  gap:40px;
+}
+
+.hero-text{
+  flex:1;
+}
+
+.hero-text h1{
+  font-size:40px;
+  margin-bottom:15px;
+}
+
+.hero-text p{
+  margin-bottom:20px;
+}
+
+.hero-text button{
+  padding:12px 24px;
+  background:#2563eb;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:15px;
+}
+
+.hero-text button a{
+  color:white;
+  text-decoration:none;
+}
+
+.hero-image{
+  flex:1;
+}
+
+.hero-image img{
+  width:100%;
+  height:auto;
+  border-radius:10px;
+  aspect-ratio:480/728;
+  max-width:480px;
+}
+
+/* Content section (sub pages) */
+.content{
+  padding:60px 8%;
+  max-width:900px;
+}
+
+.content h1{
+  font-size:36px;
+  margin-bottom:15px;
+  color:#2563eb;
+}
+
+.content p{
+  font-size:17px;
+  line-height:1.7;
+  margin-bottom:15px;
+}
+
+/* Features - Grid */
+.features{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+  padding:50px 8%;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  transition:transform 0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.card h3{
+  color:#2563eb;
+  margin-bottom:10px;
+}
+
+/* Footer */
+.footer{
+  text-align:center;
+  padding:25px 8%;
+  background:#1e293b;
+  color:white;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .navbar{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  .nav-links{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .hero{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .hero-text h1{
+    font-size:32px;
+  }
+}
